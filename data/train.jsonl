@@ -1,0 +1,3 @@
+{"prompt":"What is a unit test?","response":"A unit test checks one small piece of a program in isolation, so failures are easier to diagnose."}
+{"prompt":"Why should I use version control?","response":"Version control records changes over time, helps you collaborate, and lets you restore earlier versions of your work."}
+{"prompt":"Explain what a Python function is.","response":"A Python function is a reusable block of code. Define one with def, give it a name, and call it with parentheses."}
